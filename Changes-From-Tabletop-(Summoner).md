@@ -4,7 +4,7 @@
 * Airborn Form replaces Glider form at 1st level, as flying is significantly less useful in Dawnsbury day.
 * Instead of splitting a spell slot into two summon slots, Master Summoner instead grants an extra slot of the highest level that can only be used to cast a summon spell.
 * Boost Summons also shares the effects of Reinforce Eidolon.
-* The Angel Eidolon's symbiosis ability has been changed to 'Angelic Aegis', allowing them to parry and defend adjacent allies from attacks. This also enables a pseduo champions reaction that allows your angel to use their reaction mitigate damage that ally receives.
+* The Angel Eidolon's symbiosis ability has been changed to 'Angelic Aegis', allowing them to parry and defend adjacent allies from attacks. This also enables a pseduo champions reaction that allows your angel to use their reaction mitigate damage that ally receives. If you enjoy Traveler's Aura, you can take it as a feat or instead of Angelic Aegis.
 * The Anger Phantom Eidolon's Furious Strike ability has been changed to Frenzied Assault, which emulates the 1st level fighter feat 'Double Slice' instead of 'Power Attack', which wasn't really worth using without a d12 weapon.
 * The Anger Phantom Eidolon's Seething Frenzy symbiosis ability now grants a flat +4 bonus to damage that stacks with boost eidolon, instead of granting the effects of boost eidolon.
 * The Beast Eidolon’s ‘Beast’s Charge’ feature uses Dawnsbury's LoS logic to determine what a 'straight line' is, which is much more generous than would typically be expected in tabletop.
@@ -18,3 +18,4 @@
 * Elemental Eidolon (Wood) replaces their defunct out of combat healing ability with a 1 action self heal. It heals for 3 x their level, and can be used once per day.
 * Weapon investing now works very similarly to the tabletop, but the order of priority is fixed. It goes handwraps -> main hand -> off hand, skipping any empty on non-magical equipment. You can then manually change your currently invested weapon via an 'Invest Weapon' action, tucked away in the 'Other Maneuvers' popout.
 * Spells cast by your Eidolon do not use your spellcasting ability mod for values related to spell effects (such as the extra damage from Electric Arc). Attack and DCs are based on the summoner's as usual however. It's ambiguous as to whether this is how it works in tabletop, but mostly it would just be a lot of work to fix this.
+* Added the Blood Drain evolution feat to support vampiric pet character fantasies.
